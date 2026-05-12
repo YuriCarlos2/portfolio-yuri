@@ -74,13 +74,17 @@ export default function Home() {
               </p>
 
               <div className="flex gap-4 pt-4">
-                <Button className="bg-accent text-accent-foreground hover:bg-accent/90">
-                  Ver Projetos
-                  <ArrowRight className="ml-2 w-4 h-4" />
-                </Button>
-                <Button variant="outline" className="border-border text-foreground hover:bg-secondary">
-                  Baixar Currículo
-                </Button>
+                <a href="#projetos">
+                  <Button className="bg-accent text-accent-foreground hover:bg-accent/90">
+                    Ver Projetos
+                    <ArrowRight className="ml-2 w-4 h-4" />
+                  </Button>
+                </a>
+                <a href="https://drive.google.com" target="_blank" rel="noopener noreferrer">
+                  <Button variant="outline" className="border-border text-foreground hover:bg-secondary">
+                    Baixar Currículo
+                  </Button>
+                </a>
               </div>
             </div>
 
@@ -208,12 +212,16 @@ export default function Home() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button className="bg-accent text-accent-foreground hover:bg-accent/90">
-                Enviar Email
-              </Button>
-              <Button variant="outline" className="border-border text-foreground hover:bg-background">
-                Conectar no LinkedIn
-              </Button>
+                <a href="mailto:yuricarlos023@gmail.com">
+                  <Button className="bg-accent text-accent-foreground hover:bg-accent/90">
+                    Enviar Email
+                  </Button>
+                </a>
+                <a href="https://www.linkedin.com/in/yuri-carlos-a78900227/" target="_blank" rel="noopener noreferrer">
+                  <Button variant="outline" className="border-border text-foreground hover:bg-background">
+                    Conectar no LinkedIn
+                  </Button>
+                </a>
             </div>
           </div>
         </section>

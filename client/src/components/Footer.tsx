@@ -43,7 +43,8 @@ export default function Footer() {
           {/* Contato */}
           <div>
             <h3 className="text-lg font-semibold text-foreground mb-4">Contato</h3>
-            <p className="text-muted-foreground text-sm mb-2">Email: seu.email@example.com</p>
+            <p className="text-muted-foreground text-sm mb-2">Email: yuricarlos023@gmail.com</p>
+            <p className="text-muted-foreground text-sm mb-2">Tel: (31) 97192-2312</p>
             <p className="text-muted-foreground text-sm">
               Disponível para oportunidades e colaborações
             </p>

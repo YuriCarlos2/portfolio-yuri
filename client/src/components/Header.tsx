@@ -32,7 +32,7 @@ export default function Header() {
           {/* Ícones de Redes Sociais */}
           <div className="flex gap-4">
             <a
-              href="https://github.com"
+              href="https://github.com/YuriCarlos2"
               target="_blank"
               rel="noopener noreferrer"
               className="text-foreground hover:text-accent transition-colors"
@@ -41,7 +41,7 @@ export default function Header() {
               <Github size={20} />
             </a>
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/yuri-carlos-a78900227/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-foreground hover:text-accent transition-colors"
@@ -50,7 +50,7 @@ export default function Header() {
               <Linkedin size={20} />
             </a>
             <a
-              href="mailto:seu.email@example.com"
+              href="mailto:yuricarlos023@gmail.com"
               className="text-foreground hover:text-accent transition-colors"
               aria-label="Email"
             >
