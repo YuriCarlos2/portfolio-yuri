@@ -7,11 +7,11 @@ import { ArrowRight, Code2, Database, Zap } from "lucide-react";
 export default function Home() {
   const projects = [
     {
-      title: "Projeto 1",
-      description: "Descrição do seu primeiro projeto. Tecnologias utilizadas e funcionalidades principais.",
-      technologies: ["React", "TypeScript", "TailwindCSS"],
-      link: "#",
-      status: "Em Desenvolvimento",
+      title: "Spotify Backoffice",
+      description: "API REST completa com gerenciador de bandas e álbuns. Implementei endpoints CRUD, validações com Zod, interface dark mode estilo Spotify e modais interativos. Projeto pronto para produção com TypeScript e tratamento robusto de erros.",
+      technologies: ["Next.js", "TypeScript", "Zod", "React Hot Toast", "TailwindCSS"],
+      link: "https://github.com/YuriCarlos2/spotify-backoffice",
+      status: "Concluído",
     },
     {
       title: "Projeto 2",
